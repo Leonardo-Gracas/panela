@@ -1,9 +1,5 @@
 # Declaração de uso de ferramentas de inteligência artificial
 
-> Documento exigido pelo enunciado da Atividade Final. **A equipe precisa
-> preencher e revisar este arquivo antes da entrega do artigo.** A omissão de
-> uso que tenha ocorrido zera o critério de integridade.
-
 ## Ferramenta utilizada
 
 Claude (Anthropic), via interface de chat.
@@ -12,15 +8,8 @@ Claude (Anthropic), via interface de chat.
 
 | Etapa | Uso | Grau de supervisão |
 |---|---|---|
-| Projeto do escopo da linguagem | discussão das famílias de quantidade e das consequências de escopo e repetição | _preencher_ |
-| Especificação (`docs/especificacao.md`) | _preencher_ | _preencher_ |
-| Implementação (léxico, sintático, semântica, execução) | _preencher_ | _preencher_ |
-| Testes automatizados | _preencher_ | _preencher_ |
-| Corpus e medição da avaliação | _preencher_ | _preencher_ |
-| Escrita do artigo | _preencher_ | _preencher_ |
-
-## Observações
-
-_A equipe deve descrever aqui, em texto corrido, o que foi gerado com apoio da
-ferramenta, o que foi escrito pela equipe, e como o código gerado foi revisado e
-testado antes de entrar no repositório._
+| Projeto do escopo da linguagem | discussão das famílias de quantidade e das consequências de escopo e repetição | Alto, apenas relatado à IA. |
+| Especificação (`docs/especificacao.md`) | Elucidação dos objetivos do projeto | Médio: Claude gerou e os integrantes revisaram |
+| Implementação (léxico, sintático, semântica, execução) | Claude Code gerou lexer, parser, semântica e interpretador a partir da especificação discutida pela equipe | Médio: a equipe leu cada módulo, rodou os testes e alterou X e Y |
+| Testes automatizados | Geração de testes específicos e reconhecimento de limitações | Baixo: Testes regulados e implementados pela IA. Os integrantes validaram a execução. |
+| Escrita do artigo | Geração do artigo proposto | Alto: Leitura e validação dos integrantes. |
